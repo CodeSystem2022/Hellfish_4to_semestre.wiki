@@ -4,9 +4,11 @@ Scrum es un marco de trabajo para el [desarrollo ágil de software](https://es.w
 ***
 
 #### Tareas de un Scrum master en GitHub
-- Primero creamos un proyecto en la pestaña Projects
-- Luego el Scrum semanal organiza todas las tareas
-- El scrum asigna tareas a miembros del equipo
+- Primero, el Scrum Master crea un proyecto en la pestaña Projects 👩‍💻
+- Luego, en el transcurso de la semana, organiza todas las tareas 📋
+- El Scrum asigna tareas a los miembros del equipo 🤝
+- Durante el sprint, el Scrum asegura el flujo constante de tareas 🚀
+
 
 ***
 
@@ -17,3 +19,7 @@ Scrum es un marco de trabajo para el [desarrollo ágil de software](https://es.w
 3. In review 👀
 4. Done ✅
 
+***
+
+#### En Resumen
+En definitiva, el Scrum Master desempeña un rol crucial en la implementación exitosa de metodologías ágiles en GitHub. Desde la configuración inicial hasta la supervisión diaria del flujo de trabajo, su liderazgo y enfoque en el equipo son esenciales para lograr entregas eficientes y de alta calidad.
