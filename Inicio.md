@@ -1,6 +1,6 @@
 # 👋 Hola! Bienvenidos a la Wiki Hellfish
 
-## Nuestra Metodología: 
+## Nuestra Metodología
 Dinámica Scrum y Liderazgo Semanal
 
 - **Enfoque en Scrum**: Adoptamos la metodología Scrum para potenciar nuestra agilidad.
