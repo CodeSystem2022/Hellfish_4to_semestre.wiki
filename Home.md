@@ -12,6 +12,5 @@ Dinámica Scrum y Liderazgo Semanal
 ### Links
 * [ReadMe](https://github.com/CodeSystem2022/Hellfish_4to_semestre/blob/main/README.md)
 * [Trabajo en equipo](https://github.com/CodeSystem2022/Hellfish_4to_semestre/wiki/Trabajo-en-equipo#scrum-en-github)
-* [SCRUM en GitHub](https://github.com/CodeSystem2022/Hellfish_4to_semestre/wiki/Trabajo-en-equipo#armado-de-project)
 ### Proyectos
 * [Semana 1](https://github.com/orgs/CodeSystem2022/projects/1149)
