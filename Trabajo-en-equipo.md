@@ -18,8 +18,3 @@ Scrum es un marco de trabajo para el [desarrollo ágil de software](https://es.w
 2. In Progress 🚀
 3. In review 👀
 4. Done ✅
-
-***
-
-#### En Resumen
-En definitiva, el Scrum Master desempeña un rol crucial en la implementación exitosa de metodologías ágiles en GitHub. Desde la configuración inicial hasta la supervisión diaria del flujo de trabajo, su liderazgo y enfoque en el equipo son esenciales para lograr entregas eficientes y de alta calidad.
