@@ -1,4 +1,4 @@
-# 👋 Hola! Bienvenidos a nuestra Wiki
+# 👋 Hola! Bienvenidos a nuestra Wiki Hellfish
 
 ## Nuestra Metodología: 
 ### Dinámica Scrum y Liderazgo Semanal
