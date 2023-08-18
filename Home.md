@@ -7,3 +7,8 @@
 - **Scrum Lead Rotativo**: Semanalmente, un miembro asume el rol de Scrum Lead.
 - **Responsabilidades del Scrum Lead**: Encargado de crear el Proyecto Semanal, coordinar las tareas, asignarlas al equipo y garantizar el progreso mediante milestones y tags.
 - **Control Efectivo**: Desde milestones hasta tags, el Scrum Lead asegura un avance constante hacia nuestros objetivos.
+***
+### Links
+* [ReadMe](https://github.com/CodeSystem2022/Hellfish_4to_semestre/blob/main/README.md)
+### Proyectos
+* [Semana 1](https://github.com/orgs/CodeSystem2022/projects/1149)
