@@ -19,3 +19,4 @@ Dinámica Scrum y Liderazgo Semanal
 * [Semana 4](https://github.com/orgs/CodeSystem2022/projects/1453)
 * [Semana 5](https://github.com/orgs/CodeSystem2022/projects/1454)
 * [Semana 6](https://github.com/orgs/CodeSystem2022/projects/1515)
+* [Semana 7](https://github.com/orgs/CodeSystem2022/projects/1587)
